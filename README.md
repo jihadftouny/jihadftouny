@@ -2,9 +2,11 @@
 
 **AI & Software Engineer · I build AI systems and teach them (AUB · Microsoft · G42) · and I make games**
 
-I build AI systems that do real work for real customers, not demos.
+I build AI systems that people actually use, and I write the courses that teach other people to build them.
 
-I also write AI courses. My material has run at AUB, with Microsoft, at G42, ZAKA and SE Factory. And I still make games, which is where I started.
+Some of what I can show you: a platform that turns an idea into a finished children's storybook, a tool that spots AI-written text without needing a large model to do it, and the courses I have written.
+
+My teaching material has run at AUB, with Microsoft, at G42, ZAKA and SE Factory. I have taught and mentored more than 400 people directly. And I still make games, which is where I started.
 
 **[→ portfolio.ftouny.com](https://portfolio.ftouny.com)**
 
