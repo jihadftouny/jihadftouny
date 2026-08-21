@@ -2,7 +2,8 @@
 
 **AI Engineer · AI curriculum author (AUB · Microsoft · G42) · I build AI systems and games**
 
-I ship LLM systems end-to-end — customer-facing agents, RAG pipelines, and AI platforms — where the data is confidential and the cost of a wrong answer is real. Alongside that, I design and teach
+I ship LLM systems end-to-end — customer-facing agents, RAG pipelines, AI platforms, and the backend infrastructure
+they run on — where the data is confidential and the cost of a wrong answer is real. Alongside that, I design and teach
 AI programs: I authored AUB's 8-week AI Starter Kit certificate, co-authored the UAE AI Academy curriculum with
 Microsoft, and mentor and review code for SE Factory's AI Engineering Bootcamp. 400+ people have been through
 programs I've built.
