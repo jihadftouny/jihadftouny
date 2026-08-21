@@ -2,8 +2,7 @@
 
 **AI & Software Engineer · I build AI systems and teach them (AUB · Microsoft · G42) · and I make games**
 
-I ship LLM systems end-to-end: customer-facing agents, RAG pipelines, AI platforms, and the backend infrastructure
-they run on, where the data is confidential and the cost of a wrong answer is
+I ship LLM systems end-to-end: customer-facing agents, RAG pipelines and AI platforms, where the data is confidential and the cost of a wrong answer is
 real. Alongside that, I design and teach AI programs. I co-authored AUB's 8-week AI Starter Kit certificate and the UAE
 AI Academy curriculum with Microsoft, and mentor and review code for SE Factory's AI
 Engineering Bootcamp. I've taught and mentored 400+ students directly, and the programs I built at ZAKA trained
