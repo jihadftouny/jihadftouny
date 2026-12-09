@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-hidden="true">
+<defs>
+  <clipPath id="p"><path d="M1 1H1176L1199 24V179H1Z"/></clipPath>
+  <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#fff" stop-opacity=".25"/><stop offset="1" stop-color="#fff" stop-opacity="1"/>
+  </linearGradient>
+  <linearGradient id="side" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity=".15"/><stop offset=".35" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="1"/>
+  </linearGradient>
+  <mask id="m"><rect width="1200" height="180" fill="url(#fade)"/></mask>
+  <mask id="ms"><rect width="1200" height="180" fill="url(#side)"/></mask>
+  <radialGradient id="g" cx=".62" cy=".2" r=".55"><stop offset="0" stop-color="#7B86FF" stop-opacity="0.28"/><stop offset="1" stop-color="#7B86FF" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#p)">
+  <rect width="1200" height="180" fill="#080A1C"/>
+  <rect width="1200" height="180" fill="url(#g)"/>
+  <g mask="url(#ms)"><g mask="url(#m)" opacity="0.55"><g stroke="#7B86FF" stroke-width="1" fill="none"><line x1="744.0" y1="50.4" x2="-796.0" y2="180"/><line x1="744.0" y1="50.4" x2="-726.0" y2="180"/><line x1="744.0" y1="50.4" x2="-656.0" y2="180"/><line x1="744.0" y1="50.4" x2="-586.0" y2="180"/><line x1="744.0" y1="50.4" x2="-516.0" y2="180"/><line x1="744.0" y1="50.4" x2="-446.0" y2="180"/><line x1="744.0" y1="50.4" x2="-376.0" y2="180"/><line x1="744.0" y1="50.4" x2="-306.0" y2="180"/><line x1="744.0" y1="50.4" x2="-236.0" y2="180"/><line x1="744.0" y1="50.4" x2="-166.0" y2="180"/><line x1="744.0" y1="50.4" x2="-96.0" y2="180"/><line x1="744.0" y1="50.4" x2="-26.0" y2="180"/><line x1="744.0" y1="50.4" x2="44.0" y2="180"/><line x1="744.0" y1="50.4" x2="114.0" y2="180"/><line x1="744.0" y1="50.4" x2="184.0" y2="180"/><line x1="744.0" y1="50.4" x2="254.0" y2="180"/><line x1="744.0" y1="50.4" x2="324.0" y2="180"/><line x1="744.0" y1="50.4" x2="394.0" y2="180"/><line x1="744.0" y1="50.4" x2="464.0" y2="180"/><line x1="744.0" y1="50.4" x2="534.0" y2="180"/><line x1="744.0" y1="50.4" x2="604.0" y2="180"/><line x1="744.0" y1="50.4" x2="674.0" y2="180"/><line x1="744.0" y1="50.4" x2="744.0" y2="180"/><line x1="744.0" y1="50.4" x2="814.0" y2="180"/><line x1="744.0" y1="50.4" x2="884.0" y2="180"/><line x1="744.0" y1="50.4" x2="954.0" y2="180"/><line x1="744.0" y1="50.4" x2="1024.0" y2="180"/><line x1="744.0" y1="50.4" x2="1094.0" y2="180"/><line x1="744.0" y1="50.4" x2="1164.0" y2="180"/><line x1="744.0" y1="50.4" x2="1234.0" y2="180"/><line x1="744.0" y1="50.4" x2="1304.0" y2="180"/><line x1="744.0" y1="50.4" x2="1374.0" y2="180"/><line x1="744.0" y1="50.4" x2="1444.0" y2="180"/><line x1="744.0" y1="50.4" x2="1514.0" y2="180"/><line x1="744.0" y1="50.4" x2="1584.0" y2="180"/><line x1="744.0" y1="50.4" x2="1654.0" y2="180"/><line x1="744.0" y1="50.4" x2="1724.0" y2="180"/><line x1="744.0" y1="50.4" x2="1794.0" y2="180"/><line x1="744.0" y1="50.4" x2="1864.0" y2="180"/><line x1="744.0" y1="50.4" x2="1934.0" y2="180"/><line x1="744.0" y1="50.4" x2="2004.0" y2="180"/><line x1="744.0" y1="50.4" x2="2074.0" y2="180"/><line x1="744.0" y1="50.4" x2="2144.0" y2="180"/><line x1="744.0" y1="50.4" x2="2214.0" y2="180"/><line x1="744.0" y1="50.4" x2="2284.0" y2="180"/><line x1="0" y1="53.6" x2="1200" y2="53.6"/><line x1="0" y1="62.4" x2="1200" y2="62.4"/><line x1="0" y1="76.3" x2="1200" y2="76.3"/><line x1="0" y1="95.2" x2="1200" y2="95.2"/><line x1="0" y1="118.8" x2="1200" y2="118.8"/><line x1="0" y1="147.1" x2="1200" y2="147.1"/><line x1="0" y1="180.0" x2="1200" y2="180.0"/></g></g></g>
+</g>
+<path d="M1 1H1176L1199 24V179H1Z" fill="none" stroke="#1E2452" stroke-width="2"/>
+<path d="M14 34V14H34M1186 146V166H1166" stroke="#7B86FF" stroke-width="2" fill="none" opacity=".8"/>
+<g transform="translate(48 40) scale(1.5625)"><path d="M2 2H48L58 12H2ZM2 12H16.5V20H30V38A8 8 0 0 1 22 46H2ZM38 20H62V26H38ZM38 34H62V62H2V54H22A16 16 0 0 0 38 38Z" fill="#7B86FF"/></g>
+<rect x="176" y="89" width="120" height="2" fill="#7B86FF"/>
+<rect x="296" y="89.5" width="408" height="1" fill="#1E2452"/>
+</svg>

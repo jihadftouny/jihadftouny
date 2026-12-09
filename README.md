@@ -1,41 +1,51 @@
-### Hi, I'm Jihad 👋
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-day.svg">
+  <img alt="Jihad Ftouny" src="assets/header-night.svg" width="100%">
+</picture>
 
-**AI & Software Engineer · I build AI systems and teach them (AUB · Microsoft · G42) · and I make games**
+### Hi, I'm Jihad
 
-I build AI systems that people actually use, and I write the courses that teach other people to build them.
+**AI Engineer · LLM Agents for Arabic/English Documents**
 
-I am an AI and software engineer in Beirut. On my own time I built a platform that puts a child into their own picture book, and a tool that spots AI-written text without needing a large model to do it.
+I design and ship production LLM agents: agents that read emails and ID documents and act on legacy systems, built to survive failures and backed by regression tests.
 
-My teaching material has run at AUB, with Microsoft, at G42, ZAKA and SE Factory. I have taught and mentored more than 400 people directly. And I still make games, which is where I started.
+I'm also an AI educator. Course material I wrote for ZAKA reached 7,000+ people in 2025, with programmes for AUB, Microsoft and G42 Inception, and I have taught and mentored 400+ people directly. And I still make games, which is where I started.
 
 **[→ ftouny.com](https://ftouny.com)**
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-day.svg">
+  <img alt="" src="assets/divider-night.svg" width="100%">
+</picture>
 
 ### Selected work
 
 | | What it is |
 |---|---|
-| **[GPTector](https://gptector-flask.onrender.com/)** · [code](https://github.com/jihadftouny/gptector-flask) | Spots AI-written text without needing a large model to do it. Most detectors are themselves big models, which is expensive for what is really a yes or no question. This one runs on an ordinary CPU and handles short text, which is where most detectors fall apart. Built in support of SUPSI research. |
-| **Magic Wonder** | Turns a child's photo into a personalized picture book. Pick a story template, upload a photo, and it swaps the child's face into every illustrated page, lets you redo any page you are not happy with, then lays the story text over the art and exports a PDF. Built with a partner for a client who had been assembling these by hand. |
-| **[AUB AI Starter Kit](https://aub.edu.lb/msfea/online/Programs/AI-starter-kit.html)** | An eight week certificate for people starting from zero, written for the American University of Beirut. I wrote the whole thing: the syllabus, the lessons, the assessments, and the notes future instructors teach it from. Local examples, including ones in Arabic. |
-| **[Smart glasses prototype](https://www.linkedin.com/feed/update/urn:li:activity:7090393604661071872/)** | Glasses that describe what is in front of someone who cannot see it, calling out obstacles as you walk. I led the team, and it won the AUB hackathon. |
-| **[The Void](https://github.com/jihadftouny/The-Void)** | A roguelike RPG narrated by a local language model: a deterministic TypeScript engine owns every rule and number, and a 4B model on your own machine writes the story. A full rebuild of my 2023 Java text RPG, which I wrote by hand before AI assistants. The source is published to read and study; all rights reserved. |
+| **[GPTector](https://gptector-flask.onrender.com/)** · [code](https://github.com/jihadftouny/gptector-flask) | Detects AI-written text on an ordinary CPU without a large model, answers instantly, and handles short text, where most detectors fail. Built in support of SUPSI research. |
+| **Magic Wonder** | Turns a child's photo into a print-ready personalized storybook by swapping the child's face into every illustrated page, with per-page redo and PDF export. Cut the time to make each book from about 1 hour by hand to 10 minutes. Client project with a partner. |
+| **[AUB AI Starter Kit](https://aub.edu.lb/msfea/online/Programs/AI-starter-kit.html)** | Wrote and recorded AUB's 8-week Online Professional Certificate, one of its most-enrolled online programmes, which reached 925 enrollments in 2025. |
+| **[Smart glasses](https://www.linkedin.com/feed/update/urn:li:activity:7090393604661071872/)** | Led the winning team at AUB's Tech for Accessibility hackathon, building glasses that call out obstacles and landmarks as the wearer walks. |
+| **[The Void](https://github.com/jihadftouny/The-Void)** | A roguelike RPG narrated by a language model on your own machine, while the engine deterministically decides every roll and every number. Rebuilds my first big project, a Java text RPG I wrote by hand in 2022. Source published to read and study; all rights reserved. |
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-day.svg">
+  <img alt="" src="assets/divider-night.svg" width="100%">
+</picture>
 
 ### Stack
 
-- **Build** · Python · TypeScript · Java · Node.js
-- **AI** · PyTorch · TensorFlow · scikit-learn · Hugging Face · LangChain · Ultralytics/YOLO
-- **Ship** · Docker · Git · Linux · MongoDB · Flask
-- **Games** · Unity · Three.js · RPG Maker
+Python · TypeScript/Node.js · Flask · React · Electron · Playwright · n8n/Make · Git
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-day.svg">
+  <img alt="" src="assets/divider-night.svg" width="100%">
+</picture>
 
 ### Elsewhere
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ftouny.com-66e8ff?logo=safari&logoColor=white)](https://ftouny.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jihad-ftouny)
-[![itch.io](https://img.shields.io/badge/itch.io-%23FF0B34.svg?logo=itchdotio&logoColor=white)](https://bramevet.itch.io/)
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/channel/UCumonbKsjCMF-BI8EXhIRcQ)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ftouny.com-4048BE?style=flat-square)](https://ftouny.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jihad--ftouny-4048BE?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jihad-ftouny)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-jihadftouny-4048BE?style=flat-square&logo=huggingface&logoColor=white)](https://huggingface.co/jihadftouny)
+[![itch.io](https://img.shields.io/badge/itch.io-bramevet-4048BE?style=flat-square&logo=itchdotio&logoColor=white)](https://bramevet.itch.io/)
+[![YouTube](https://img.shields.io/badge/YouTube-channel-4048BE?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/channel/UCumonbKsjCMF-BI8EXhIRcQ)
