@@ -20,13 +20,11 @@ I'm also an AI educator. Course material I wrote for ZAKA reached 7,000+ people 
 
 ### Selected work
 
-| | What it is |
-|---|---|
-| **[GPTector](https://gptector-flask.onrender.com/)** · [code](https://github.com/jihadftouny/gptector-flask) | Detects AI-written text on an ordinary CPU without a large model, answers instantly, and handles short text, where most detectors fail. Built in support of SUPSI research. |
-| **Magic Wonder** | Turns a child's photo into a print-ready personalized storybook by swapping the child's face into every illustrated page, with per-page redo and PDF export. Cut the time to make each book from about 1 hour by hand to 10 minutes. Client project with a partner. |
-| **[AUB AI Starter Kit](https://aub.edu.lb/msfea/online/Programs/AI-starter-kit.html)** | Wrote and recorded AUB's 8-week Online Professional Certificate, one of its most-enrolled online programmes, which reached 925 enrollments in 2025. |
-| **[Smart glasses](https://www.linkedin.com/feed/update/urn:li:activity:7090393604661071872/)** | Led the winning team at AUB's Tech for Accessibility hackathon, building glasses that call out obstacles and landmarks as the wearer walks. |
-| **[The Void](https://github.com/jihadftouny/The-Void)** | A roguelike RPG narrated by a language model on your own machine, while the engine deterministically decides every roll and every number. Rebuilds my first big project, a Java text RPG I wrote by hand in 2022. Source published to read and study; all rights reserved. |
+- **[GPTector](https://gptector-flask.onrender.com/)** · [code](https://github.com/jihadftouny/gptector-flask)<br>Detects AI-written text on an ordinary CPU without a large model, answers instantly, and handles short text, where most detectors fail. Built in support of SUPSI research.
+- **Magic Wonder**<br>Turns a child's photo into a print-ready personalized storybook by swapping the child's face into every illustrated page, with per-page redo and PDF export. Cut the time to make each book from about 1 hour by hand to 10 minutes. Client project with a partner.
+- **[AUB AI Starter Kit](https://aub.edu.lb/msfea/online/Programs/AI-starter-kit.html)**<br>Wrote and recorded AUB's 8-week Online Professional Certificate, one of its most-enrolled online programmes, which reached 925 enrollments in 2025.
+- **[Smart glasses](https://www.linkedin.com/feed/update/urn:li:activity:7090393604661071872/)**<br>Led the winning team at AUB's Tech for Accessibility hackathon, building glasses that call out obstacles and landmarks as the wearer walks.
+- **[The Void](https://github.com/jihadftouny/The-Void)**<br>A roguelike RPG narrated by a language model on your own machine, while the engine deterministically decides every roll and every number. Rebuilds my first big project, a Java text RPG I wrote by hand in 2022. Source published to read and study; all rights reserved.
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/divider-day.svg">
